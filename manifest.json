@@ -1,0 +1,14 @@
+
+{
+  "id": "./",
+  "name": "Agent 096 - PoC 03",
+  "short_name": "Agent 096",
+  "description": "Offline Cold Start Experiment",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#FFF8E9",
+  "theme_color": "#103719",
+  "lang": "en"
+}
